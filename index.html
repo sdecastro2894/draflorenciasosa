@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Florencia Sosa - Asesoramiento Legal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <img src="img/Logo Dra Florencia Sosa.webp" alt="Logo Dra Florencia Sosa" class="nav-logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre mi</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="btn-primary">Agendar</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <video autoplay muted loop id="hero-video">
+            <source src="Video/Hero.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+        <div class="hero-content">
+            <h1>Asesoramiento legal<br>claro y cercano</h1>
+            <p>Soy especialista en Derecho de Familia, Derecho Laboral y Violencia Basada en Género, ofreciendo un enfoque humano, comprometido y profesional.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Colsulta</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Dra. Florencia Sosa</h2>
+                    <p>Soy la Dra. En Derecho y Ciencias Sociales Florencia Sosa, abogada egresada de la Universidad de la República (UDELAR).</p>
+                    <p>Mi práctica profesional se enfoca en el Derecho de Familia, Derecho Laboral y VBG. Mi objetivo es brindarte un asesoramiento claro y cercano, donde la confianza y la empatía son tan importantes como el conocimiento legal. Estoy aquí para ofrecerte soluciones efectivas y guiarte con profesionalismo, asegurando que tus derechos e intereses estén protegidos.</p>
+                </div>
+                <div class="about-image">
+                    <img src="img/Doctora Florencia Sosa.webp" alt="Dra. Florencia Sosa">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="services-intro">
+                <h2>Áreas de Especialización en<br>Asesoramiento Legal</h2>
+                <p>En mi práctica legal, ofrezco servicios especializados en Derecho de Familia, Derecho Laboral, Violencia Basada en Género, así como en casos de Derecho Civil u otras ramas dependiendo el caso concreto. Mi enfoque es brindar un asesoramiento claro, comprometido y profesional, adaptado a las necesidades de cada cliente. Estoy aquí para ayudarte a resolver tus conflictos legales con confianza y dedicación.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Derecho de Familia: Tu bienestar es la prioridad</h3>
+                    <p>Asesoramiento en divorcios, régimen de visitas y pensiones alimentarias.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Derecho Laboral: Protegiendo tus derechos en el trabajo</h3>
+                    <p>Asesoramos en despidos tanto por parte de la empresa como del trabajador, reclamos laborales y acoso en el trabajo.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Violencia Basada en Género: Acompañamiento legal y humano</h3>
+                    <p>Brindamos asesoramiento y representación en casos de violencia doméstica, medidas de protección y defensa de tus derechos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h2>Contactame</h2>
+                <p>Podés enviarme un mensaje por WhatsApp, email o mediante el formulario.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info-wrapper">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>Respuesta más importante</p>
+                                <a href="mailto:info@draflorenciasosa.com">info@draflorenciasosa.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>Contactame en cualquier momento</p>
+                                <a href="tel:+598 92 582 280">+598 92 582 280</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="img/Logo Dra Florencia Sosa.webp" alt="Logo Dra Florencia Sosa" class="footer-logo">
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#contacto">Contacto</a>
+                    <a href="#sobre-mi">Sobre mi</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/dra.florenciasosa/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dra. Florencia Sosa. Todos los derechos reservados.</p>                
+                <div class="footer-creator">Web creada por <a href="https://sebastian-de-castro.web.app/" target="_blank">Sebastián de Castro</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contacto.js"></script>
+    <a href="https://wa.me/59898571163" class="whatsapp-button" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>
